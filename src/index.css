@@ -1,0 +1,34 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles for the colorful aesthetic look */
+body {
+  /* Applying the soft Lavender-Mint gradient background */
+  background: linear-gradient(135deg, theme('colors.gradient-start') 0%, theme('colors.gradient-end') 100%);
+  @apply min-h-screen font-body text-dark-text;
+}
+
+/* Glassmorphism style for cards/elements - slightly tinted for color */
+.glass-card {
+  @apply bg-card-glass backdrop-blur-md shadow-aesthetic;
+}
+
+/* Custom placeholder for lazy loading */
+.poster-lazy {
+  @apply bg-gradient-end flex items-center justify-center text-4xl text-light-gray;
+}
+
+/* Custom scrollbar matching the theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary-deep/60 rounded-full hover:bg-accent-coral;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gradient-start;
+}
